@@ -1,0 +1,6 @@
+dataset:
+    slug: "vinayak123tyagi/bearing-dataset"
+    output_dir: "data/raw/"
+
+logging:
+    level: "INFO"

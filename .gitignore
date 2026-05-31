@@ -1,0 +1,6 @@
+*.pth
+.venv/
+data/raw/
+__pycache__/
+checkpoints/
+.ipynb_checkpoints/

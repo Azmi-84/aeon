@@ -1,0 +1,13 @@
+numpy
+scipy
+torch
+kaggle
+pandas
+fastapi
+jupyter
+uvicorn
+seaborn
+pydantic
+matplotlib
+scikit-learn
+python-multipart
